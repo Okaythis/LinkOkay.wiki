@@ -2,7 +2,7 @@
 Okay application must be installed on device.
 
 # Linking
-To link service throw Okay first of all you need receive linking code. Tutorial can be found here.
+To link service throw Okay first of all you need receive linking code from tenant-server. Tutorial can be found here.
 
 If you have linking code run next code from your app:
 
