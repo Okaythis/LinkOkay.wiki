@@ -48,4 +48,4 @@ func application(_ app: UIApplication, open url: URL, options: [UIApplication.Op
 }
 ```
 
-In repo you can find test project with implemented linking.
+In repo you can find [test project](https://github.com/Okaythis/LinkOkay) with implemented linking.
