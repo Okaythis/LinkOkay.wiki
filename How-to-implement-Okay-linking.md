@@ -47,3 +47,5 @@ func application(_ app: UIApplication, open url: URL, options: [UIApplication.Op
     return true
 }
 ```
+
+In repo you can find test project with implemented linking.
